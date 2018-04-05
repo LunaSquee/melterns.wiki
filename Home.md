@@ -4,5 +4,5 @@ Melterns is an in-development mod for [Minetest](http://minetest.net) 0.5.0+ tha
 
 ## Mods
 * [Fluidity](Fluidity) - Adds molten metals
-* [Metal Melter](Metal_Melter) - Allows for melting and casting metals
+* [Metal Melter](Metal-Melter) - Allows for melting and casting metals
 * [Tinkering](Tinkering) - Allows for creating tools
