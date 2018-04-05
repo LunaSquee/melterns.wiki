@@ -8,7 +8,7 @@ The Tool Station lets you combine tool components to create tools.
 ## Part Builder
 ![](https://i.lunasqu.ee/Screenshot_18-04-05-16:49:24.png)
 
-The Part Builder allows you to create basic tool components. You can use these basic components in a [Metal Caster](Metal_Melter#metal-caster) to create casts for stronger materials.
+The Part Builder allows you to create basic tool components. You can use these basic components in a [Metal Caster](Metal-Melter#metal-caster) to create casts for stronger materials.
 
 ## Pattern Table
 ![](https://i.lunasqu.ee/Screenshot_18-04-05-16:50:54.png)
