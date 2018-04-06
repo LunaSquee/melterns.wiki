@@ -3,7 +3,7 @@ Tinkering is the mod that adds patterns, [Tool Station](#tool-station), [Part Bu
 ## Tool Station
 ![](https://i.lunasqu.ee/Screenshot_18-04-05-16:48:01.png)
 
-The Tool Station lets you combine tool components to create tools.
+The Tool Station lets you combine tool components to create tools. You can also change components of your tool or replace your tool with a material you used to craft the tool in Anvil mode.
 
 ## Part Builder
 ![](https://i.lunasqu.ee/Screenshot_18-04-05-16:49:24.png)
