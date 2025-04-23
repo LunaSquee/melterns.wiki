@@ -34,7 +34,6 @@ The basis for the fluid system is the [fluid_lib](https://git.icynet.eu/evert/fl
 ```
 
 ### Tool materials
-(TODO: there is currently no registration function, but the data is stored in `tinkering.materials`)
 
 Non-castable material:
 ```lua
@@ -53,13 +52,13 @@ local flint_modifiers = {
 	}
 }
 
-tinkering.materials.flint = {
+tinkering.register_material("flint", {
   name = "Flint",
   default = "default:flint",
   color = "#514E49",
   base = "item",
   modifier = flint_modifiers
-},
+})
 ```
 
 Castable material:
@@ -80,19 +79,13 @@ local steel_modifiers = {
 	}
 }
 
-tinkering.materials.steel = {
+tinkering.register_material("steel", {
   name = "Steel",
   color = "#FFF",
   base = "ingot",
   cast = true,
   modifier = steel_modifiers
-}
-```
-
-Register base tool:
-```lua
-tinkering.register_material_tool("flint")
-tinkering.register_material_tool("steel")
+})
 ```
 
 ### Tool parts
@@ -112,26 +105,24 @@ tinkering.register_material_tool("steel")
 ```
 
 ### Tools
-(TODO: there is currently no registration function, but the data is stored in `tinkering.tools`. currently, if you modify this manually, you're going to have to register the base tools manually for each material)
 
 ```lua
-tinkering.tools.pick = {
+tinkering.register_tool("pick", {
+        -- Name (description) of the tool
 	description = "Pickaxe",
+        -- Group caps that apply
 	groups = {"cracky"},
+        -- Amount removed from base damage group "fleshy". Negative value adds.
 	fleshy_decrement = 1,
 	components = {
-		main    = "pickaxe_head",
+		main    = "pickaxe_head",  -- Name of the primary component
 		binding = "tool_binding",
 		rod     = "tool_rod"
 	},
 	textures = {
-		main   = "tinkering_pickaxe_head.png",
-		second = "tinkering_overlay_handle_pickaxe.png",
-		offset = "1,-1"
+		main   = "tinkering_pickaxe_head.png", -- Head (main) Texture
+		second = "tinkering_overlay_handle_pickaxe.png", -- Overlay (typically a handle)
+		offset = "1,-1" -- Main's offset on the texture
 	}
-}
-
-for material,_ in pairs(tinkering.materials) do
-	tinkering.create_tool("pick", {main=material,binding="wood",rod="wood"}, false, nil)
-end
+})
 ```
