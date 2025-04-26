@@ -95,8 +95,10 @@ tinkering.register_material("steel", {
   - Component data:
 ```lua
 {
-  -- Descriptive name of the part (%s gets replaced with the name of the material)
-  description = "%s Tool Rod",
+  -- Descriptive name of the part (as standalone)
+  description = S("Tool Rod"),
+  -- Descriptive name of the part (with material name)
+  compose_description = function(n) return S("@1 Tool Rod", n) end,
   -- Cost to make this (in ingots if casting, in number of items if its not a cast)
   material_cost = 1,
   -- Image of the part (make it white so that a color can be multiplied onto it)
