@@ -30,7 +30,7 @@ Create as big of a multifurnace as you can afford. You're going to need to gathe
 ![Multifurnace small example](https://i.lunasqu.ee/melterns/multifurnace_small.png)
 
 ### Start casting!
-Melt down some gold. Place an ingot or a cheap tool part and cast the gold (right-click on the Faucet) over them to create a Cast for that part. Now you can cast your parts out of whatever metal you can melt!
+Melt down some gold. Place an ingot or a cheap tool part and cast the gold (right-click on the Faucet) over them to create a Cast for that part. Now you can cast your parts out of whatever metal you can melt! Please note that it will take about three seconds for your cast item to cool down - there is currently no animation for it, but it will hopefully be added soon.
 
 ![Multifurnace casting some gold](https://i.lunasqu.ee/melterns/multifurnace_cast.png)
 ![Multifurnace created an ingot cast](https://i.lunasqu.ee/melterns/multifurnace_cast_done.png)
