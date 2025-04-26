@@ -4,7 +4,7 @@ The basis for the fluid system is the [fluid_lib](https://git.icynet.eu/evert/fl
 
 - `fluidity.register_molten_metal(metal)` - Register a new metal which can be melted.
   - `metal` - name of the metal
-  - You're going to need three textures as well: `fluidity_<metal>_source_animated.png`, `fluidity_<metal>_flowing_animated.png` and `<mod_name>_bucket_<metal>.png` for the automatically registered bucket. The following nodes/items will be registered: `<mod_name>:<metal>_source`, `<mod_name>:<metal>_flowing` and `<mod_name>:bucket_<metal>`
+  - You're going to need three textures as well: `<mod_name>_<metal>_source_animated.png`, `<mod_name>_<metal>_flowing_animated.png` and `<mod_name>_bucket_<metal>.png` for the automatically registered bucket. The following nodes/items will be registered: `<mod_name>:<metal>_source`, `<mod_name>:<metal>_flowing` and `<mod_name>:bucket_<metal>`
  
 - `fluidity.register_melt(item, metal, type)` - Register an item that gets melted down to a metal.
   - `item` - meltable item
@@ -17,7 +17,7 @@ The basis for the fluid system is the [fluid_lib](https://git.icynet.eu/evert/fl
 - `metal_caster.register_cast(name, data)` - Register a new cast for a part.
   - `name` - Name of the part you're casting
   - `data` - See below
-  - Register a new cast. Needs a texture: `caster_<name>_cast.png`
+  - Register a new cast. Needs a texture: `<mod_name>_<name>_cast.png`
   - Casts are automatically registered as meltables (they melt back down to gold)
   - Cast data:
 ```lua
